@@ -1,3 +1,3 @@
-[Cyrus Stoller](htpp://cyrusstoller.com/) wrote the original software powering RevTilt.  
-[Alex Burka](https://www.alexburka.com/)  
-[Ryan Stevens](http://ryanstevens.com/)  
+- [Cyrus Stoller](htpp://www.cyrusstoller.com/) wrote the original software powering RevTilt.  
+- [Alex Burka](https://www.alexburka.com/)  
+- [Ryan Stevens](http://ryanstevens.com/)  
